@@ -4,7 +4,15 @@ import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import { createStackNavigator } from '@react-navigation/stack';
 
 import { theme } from '@constants';
-import { MessagesScreen, CheckInScreen, CoursesScreen, DirectoryScreen, EventsScreen, ProfileScreen } from '@screens';
+import {
+  AlumniScreen,
+  MessagesScreen,
+  CheckInScreen,
+  CoursesScreen,
+  DirectoryScreen,
+  EventsScreen,
+  ProfileScreen
+} from '@screens';
 import { navigationRef } from '@navigation/NavigationService';
 import { TabBar, Icon } from '@components';
 
@@ -12,6 +20,7 @@ import { TabBar, Icon } from '@components';
 const EventsStack = createStackNavigator();
 const DirectoryStack = createStackNavigator();
 const CoursesStack = createStackNavigator();
+const AlumniStack = createStackNavigator();
 const CheckInStack = createStackNavigator();
 const MessagesStack = createStackNavigator();
 const ProfileStack = createStackNavigator();
@@ -37,6 +46,14 @@ const CoursesStackNavigator = () => {
     <CoursesStack.Navigator screenOptions={{ headerShown: false }}>
       <CoursesStack.Screen name="Courses" component={CoursesScreen} />
     </CoursesStack.Navigator>
+  );
+};
+
+const AlumniStackNavigator = () => {
+  return (
+    <AlumniStack.Navigator screenOptions={{ headerShown: false }}>
+      <AlumniStack.Screen name="Alumni" component={AlumniScreen} />
+    </AlumniStack.Navigator>
   );
 };
 
@@ -89,6 +106,8 @@ const AppNavigator = () => {
                 return <Icon name="contacts" family="AntDesign" color={color} size={size} />;
               case 'Courses':
                 return <Icon name="book-open" family="Feather" color={color} size={size} />;
+              case 'Alumni':
+                return <Icon name="briefcase" family="Feather" color={color} size={size} />;
               case 'Check In':
                 return <Icon name="check-square" family="Feather" color={color} size={size} />;
               case 'Messages':
@@ -106,6 +125,7 @@ const AppNavigator = () => {
         <Tab.Screen name="Events" component={EventsStackNavigator} />
         <Tab.Screen name="Directory" component={DirectoryStackNavigator} />
         <Tab.Screen name="Courses" component={CoursesStackNavigator} />
+        <Tab.Screen name="Alumni" component={AlumniStackNavigator} />
         <Tab.Screen name="Check In" component={CheckInStackNavigator} />
         <Tab.Screen name="Messages" component={MessagesStackNavigator} />
         <Tab.Screen name="Profile" component={ProfileStackNavigator} />
