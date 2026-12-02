@@ -29,6 +29,8 @@ import LocalModalController from './LocalModalController';
 import ModalController from './ModalController';
 import PageSection from './PageSection';
 import PartialPageModal from './PartialPageModal';
+import PointCategoryButton from './PointCategoryButton';
+import PointEventsList from './PointEventsList';
 import PopupButton from './PopupButton';
 import PopupModal from './PopupModal';
 import RadioList from './RadioList';
@@ -79,6 +81,8 @@ export {
   ModalController,
   PageSection,
   PartialPageModal,
+  PointCategoryButton,
+  PointEventsList,
   PopupButton,
   PopupModal,
   RadioList,
