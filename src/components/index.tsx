@@ -1,4 +1,7 @@
 import AdviceItem from './AdviceItem';
+import AlumniCard from './AlumniCard';
+import AlumniContact from './AlumniContact';
+import AlumniJob from './AlumniJob';
 import BackButton from './BackButton';
 import Badge from './Badge';
 import Block from './Block';
@@ -51,6 +54,9 @@ import VotingController from './VotingController';
 
 export {
   AdviceItem,
+  AlumniCard,
+  AlumniContact,
+  AlumniJob,
   BackButton,
   Badge,
   Block,
